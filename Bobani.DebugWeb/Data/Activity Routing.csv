@@ -1,0 +1,9 @@
+﻿Bus Rule ID,Mood,Operator,Mood Score,Intended Activity,Routed Activity
+1,Drunk,>,4,Sleep,Drunk Sleep
+2,High,>,4,Sleep,High Sleep
+3,Drunk,>,4,Sleep,Crunk Sleep
+3,High,>,4,Sleep,Crunk Sleep
+4,Energy,> ,4,Sleep,Taking sleeping pill
+5,Energy,>,4,Drunk Sleep,Taking sleeping pill
+6,Energy,>,4,High Sleep,Taking sleeping pill
+7,Energy,>,4,Crunk Sleep,Taking sleeping pill

@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Bobani.DebugWeb.props" />
-</Project>
